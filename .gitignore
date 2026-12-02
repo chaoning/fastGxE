@@ -4,3 +4,8 @@ external/intel/
 .codex
 __pycache__/
 example/output/
+
+# Example genotypes: recreated from GEMMA by example/fetch_human_example.sh, not redistributed
+example/test.bed
+example/test.bim
+example/test.fam
