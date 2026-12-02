@@ -27,7 +27,7 @@ The `example/` directory contains a minimal dataset for testing the software:
 
 This dataset is intentionally small. It is useful for checking that the workflow runs end to end, but it is not large enough to provide stable real-data inference.
 
-The genotypes `test.bed/bim/fam` are not distributed with fastGxE: they are derived from the GEMMA test data `example/HLC` (GEMMA commit d9556d0, GPL-3), whose original source is not documented. Create them once before running the tutorial (needs curl and PLINK 1.9; see `example/README.md`):
+The genotypes `test.bed/bim/fam` are not distributed with fastGxE: they are derived from the GEMMA test data `example/HLC` (GEMMA commit d9556d0, GPL-3). Create them once before running the tutorial (needs curl and PLINK 1.9; see `example/README.md`):
 
 ```bash
 bash fetch_human_example.sh

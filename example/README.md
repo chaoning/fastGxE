@@ -1,6 +1,6 @@
 # Example data
 
-The example genotypes `test.bed/bim/fam` (427 individuals, 256,868 SNPs) are not distributed with fastGxE. They are derived from the PLINK files `example/HLC.bed/bim/fam` of the GEMMA repository (https://github.com/genetics-statistics/GEMMA, commit d9556d0, 14 August 2017; included in GEMMA releases v0.97 to v0.98.5; 427 individuals and 358,499 SNPs). GEMMA is distributed under the GNU General Public License v3. The GEMMA repository does not document where these data come from.
+The example genotypes `test.bed/bim/fam` (427 individuals, 256,868 SNPs) are not distributed with fastGxE. They are derived from the PLINK files `example/HLC.bed/bim/fam` of the GEMMA repository (https://github.com/genetics-statistics/GEMMA, commit d9556d0, 14 August 2017; included in GEMMA releases v0.97 to v0.98.5; 427 individuals and 358,499 SNPs). GEMMA is distributed under the GNU General Public License v3.
 
 Create them before running the tutorial (needs curl and PLINK 1.9; set `PLINK=/path/to/plink` if PLINK is not on your `PATH`):
 
